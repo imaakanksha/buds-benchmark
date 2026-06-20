@@ -1,0 +1,73 @@
+id: cmf-buds-2a
+name: CMF Buds 2A
+brand: CMF by Nothing
+launched: "2025-03"
+mrp: 2499
+
+audio:
+  driver_type: single
+  driver_sizes_mm: [12.4]
+  driver_material: bio-fibre dynamic
+  codecs: ["AAC", "SBC"]
+  hi_res_certified: false
+  spatial_audio: false
+
+anc:
+  type: hybrid
+  depth_db: 42
+  adaptive: false
+  transparency_mode: true
+
+battery:
+  total_hours: 35
+  earbud_hours: 8
+  fast_charge: null
+  wireless_charging: false
+
+connectivity:
+  bluetooth_version: "5.4"
+  multipoint: true
+  max_devices: 2
+
+build:
+  ip_rating: IP54
+  weight_per_bud_g: 4.7
+  wear_detection: false
+
+microphone:
+  count: 4
+  enc_type: Quad-mic ENC
+
+compatibility:
+  samsung:
+    codec: AAC
+    hi_res: false
+  iphone:
+    codec: AAC
+    hi_res: false
+  oneplus:
+    codec: AAC
+    hi_res: false
+  pixel:
+    codec: AAC
+    hi_res: false
+
+prices:
+  - platform: flipkart
+    price: 2199
+  - platform: amazon
+    price: 2199
+  - platform: myntra
+    price: 2099
+
+special_features:
+  - Dirac tuned audio
+  - ChatGPT integration
+  - Nothing X app (basic EQ)
+  - 110ms low latency gaming mode
+  - Decorative dial on case
+
+tags:
+  - nothing-ecosystem
+  - budget-nothing
+  - 110ms low latency

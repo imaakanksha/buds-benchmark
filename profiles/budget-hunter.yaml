@@ -1,0 +1,21 @@
+name: budget-hunter
+description: >
+  Maximum specs per rupee. Prioritizes price value above all else.
+  Perfect for users who want the best deal, not the best specs.
+phone: null
+budget: null
+
+weights:
+  anc: 1.0
+  sound_hardware: 0.8
+  sound_on_phone: 0.8
+  battery: 1.2
+  bluetooth: 0.5
+  ip_rating: 0.5
+  mic_quality: 0.8
+  app_quality: 0.5
+  fast_charging: 0.8
+  gaming: 0.5
+  build_design: 0.5
+  freshness: 0.5
+  price_value: 2.5            # Price is king

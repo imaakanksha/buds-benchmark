@@ -1,0 +1,21 @@
+name: audiophile
+description: >
+  Sound quality above everything. Prioritizes driver hardware, codec support,
+  and sound on phone. ANC and app quality are secondary.
+phone: null
+budget: null
+
+weights:
+  anc: 0.8
+  sound_hardware: 2.0         # Hardware is king
+  sound_on_phone: 2.0         # What you actually hear
+  battery: 0.8
+  bluetooth: 0.5
+  ip_rating: 0.5
+  mic_quality: 0.5
+  app_quality: 1.2            # EQ customization matters
+  fast_charging: 0.5
+  gaming: 0.3
+  build_design: 1.0
+  freshness: 0.5
+  price_value: 0.5

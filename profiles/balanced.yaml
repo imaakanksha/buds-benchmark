@@ -1,0 +1,19 @@
+name: balanced
+description: Equal weight on all parameters — no bias toward any single feature.
+phone: null
+budget: null
+
+weights:
+  anc: 1.0
+  sound_hardware: 1.0
+  sound_on_phone: 1.0
+  battery: 1.0
+  bluetooth: 1.0
+  ip_rating: 1.0
+  mic_quality: 1.0
+  app_quality: 1.0
+  fast_charging: 1.0
+  gaming: 1.0
+  build_design: 1.0
+  freshness: 1.0
+  price_value: 1.0

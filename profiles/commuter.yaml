@@ -1,0 +1,21 @@
+name: commuter
+description: >
+  Optimized for daily commute and office use. ANC, battery life, call quality,
+  and durability are top priorities. Gaming and audiophile features are less important.
+phone: null
+budget: null
+
+weights:
+  anc: 2.0                    # Block metro/traffic noise
+  sound_hardware: 0.8
+  sound_on_phone: 0.8
+  battery: 1.5                # Long days need long battery
+  bluetooth: 0.8
+  ip_rating: 1.5              # Rain, sweat, dust
+  mic_quality: 1.5            # Calls on the go
+  app_quality: 0.8
+  fast_charging: 1.5          # Quick top-up before leaving
+  gaming: 0.3
+  build_design: 1.0
+  freshness: 0.5
+  price_value: 1.0

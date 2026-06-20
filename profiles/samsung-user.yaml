@@ -1,0 +1,22 @@
+name: samsung-user
+description: >
+  Optimized for Samsung phone users. Prioritizes sound quality on Samsung
+  (LDAC compatibility), call quality, and app integration. Accounts for the
+  fact that LHDC codecs don't work on Samsung phones.
+phone: samsung
+budget: null
+
+weights:
+  anc: 1.2
+  sound_hardware: 0.8
+  sound_on_phone: 2.0        # What actually plays on Samsung matters most
+  battery: 1.0
+  bluetooth: 0.8
+  ip_rating: 0.8
+  mic_quality: 1.5            # Call quality important for professionals
+  app_quality: 1.5            # Samsung ecosystem integration
+  fast_charging: 1.0
+  gaming: 0.5
+  build_design: 1.0
+  freshness: 0.8
+  price_value: 1.0

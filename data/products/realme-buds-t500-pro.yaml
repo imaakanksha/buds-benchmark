@@ -1,0 +1,77 @@
+id: realme-buds-t500-pro
+name: Realme Buds T500 Pro
+brand: Realme
+launched: "2026-04"
+mrp: 2799
+
+audio:
+  driver_type: single
+  driver_sizes_mm: [12.4]
+  driver_material: titanium-plated dynamic
+  codecs: ["LHDC 5.0", "AAC", "SBC"]
+  hi_res_certified: true
+  spatial_audio: true
+
+anc:
+  type: hybrid
+  depth_db: 50
+  adaptive: true
+  transparency_mode: true
+
+battery:
+  total_hours: 56
+  earbud_hours: 13.5
+  fast_charge:
+    minutes: 10
+    hours_gained: 10
+  wireless_charging: false
+
+connectivity:
+  bluetooth_version: "6.1"
+  multipoint: true
+  max_devices: 3
+
+build:
+  ip_rating: IP55
+  weight_per_bud_g: 4.5
+  wear_detection: false
+
+microphone:
+  count: 6
+  enc_type: AI-DNN
+
+compatibility:
+  samsung:
+    codec: AAC
+    hi_res: false
+  iphone:
+    codec: AAC
+    hi_res: false
+  oneplus:
+    codec: LHDC 5.0
+    hi_res: true
+  pixel:
+    codec: AAC
+    hi_res: false
+
+prices:
+  - platform: flipkart
+    price: 2999
+  - platform: croma
+    price: 2999
+  - platform: amazon
+    price: 2999
+
+special_features:
+  - Bluetooth 6.1 (newest standard)
+  - AI live translation
+  - MindFlow mode
+  - Triple-device connectivity
+  - 45ms low latency gaming
+
+tags:
+  - bt-6.1
+  - lhdc
+  - budget-king
+  - 45ms low latency
+  - gaming

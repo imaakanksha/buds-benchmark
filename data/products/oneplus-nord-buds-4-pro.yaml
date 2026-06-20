@@ -1,0 +1,69 @@
+id: oneplus-nord-buds-4-pro
+name: OnePlus Nord Buds 4 Pro
+brand: OnePlus
+launched: "2026-03"
+mrp: 3999
+
+audio:
+  driver_type: single
+  driver_sizes_mm: [12]
+  driver_material: titanium-coated
+  codecs: ["LHDC 5.0", "AAC", "SBC"]
+  hi_res_certified: true
+  spatial_audio: true
+
+anc:
+  type: hybrid
+  depth_db: 55
+  adaptive: true
+  transparency_mode: true
+
+battery:
+  total_hours: 54
+  earbud_hours: 12
+  fast_charge:
+    minutes: 10
+    hours_gained: 11
+  wireless_charging: false
+
+connectivity:
+  bluetooth_version: "5.4"
+  multipoint: true
+  max_devices: 2
+
+build:
+  ip_rating: IP55
+  weight_per_bud_g: 4.6
+  wear_detection: false
+
+microphone:
+  count: 3
+  enc_type: Clear Call AI
+
+compatibility:
+  samsung:
+    codec: AAC
+    hi_res: false
+  iphone:
+    codec: AAC
+    hi_res: false
+  oneplus:
+    codec: LHDC 5.0
+    hi_res: true
+
+prices:
+  - platform: flipkart
+    price: 3999
+  - platform: amazon
+    price: 3999
+  - platform: oneplus.in
+    price: 3999
+
+special_features:
+  - 55dB Real-time AI ANC
+  - Spatial Audio with head tracking
+  - AI Translation
+
+tags:
+  - lhdc
+  - flagship-anc

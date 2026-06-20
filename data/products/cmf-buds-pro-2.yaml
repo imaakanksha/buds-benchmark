@@ -1,0 +1,77 @@
+id: cmf-buds-pro-2
+name: CMF Buds Pro 2
+brand: CMF by Nothing
+launched: "2025-07"
+mrp: 4999
+
+audio:
+  driver_type: dual
+  driver_sizes_mm: [11, 6]
+  driver_material: "dynamic + planar tweeter"
+  codecs: ["LDAC", "AAC", "SBC"]
+  hi_res_certified: true
+  spatial_audio: true
+
+anc:
+  type: hybrid
+  depth_db: 50
+  adaptive: true
+  transparency_mode: true
+
+battery:
+  total_hours: 43
+  earbud_hours: 11
+  fast_charge:
+    minutes: 10
+    hours_gained: 1.5
+  wireless_charging: false
+
+connectivity:
+  bluetooth_version: "5.3"
+  multipoint: true
+  max_devices: 2
+
+build:
+  ip_rating: IP55
+  weight_per_bud_g: 4.9
+  wear_detection: true
+
+microphone:
+  count: 6
+  enc_type: AI-DNN
+
+compatibility:
+  samsung:
+    codec: LDAC
+    hi_res: true
+  iphone:
+    codec: AAC
+    hi_res: false
+  oneplus:
+    codec: LDAC
+    hi_res: true
+  pixel:
+    codec: LDAC
+    hi_res: true
+
+prices:
+  - platform: flipkart
+    price: 3799
+  - platform: croma
+    price: 3799
+  - platform: amazon
+    price: 3999
+
+special_features:
+  - Smart Dial on case
+  - ChatGPT integration
+  - Nothing X app with 8-band EQ
+  - Adaptive ANC
+
+tags:
+  - ldac
+  - dual-driver
+  - smart-dial
+  - nothing
+  - hi-res
+  - 60ms low latency

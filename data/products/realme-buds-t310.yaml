@@ -1,0 +1,64 @@
+id: realme-buds-t310
+name: Realme Buds T310
+brand: Realme
+launched: "2024-08"
+mrp: 2499
+
+audio:
+  driver_type: single
+  driver_sizes_mm: [12.4]
+  driver_material: titanized diaphragm
+  codecs: ["AAC", "SBC"]
+  hi_res_certified: false
+  spatial_audio: true
+
+anc:
+  type: hybrid
+  depth_db: 46
+  adaptive: false
+  transparency_mode: true
+
+battery:
+  total_hours: 40
+  earbud_hours: 10
+  fast_charge:
+    minutes: 10
+    hours_gained: 6
+  wireless_charging: false
+
+connectivity:
+  bluetooth_version: "5.4"
+  multipoint: true
+  max_devices: 2
+
+build:
+  ip_rating: IP55
+  weight_per_bud_g: 4.4
+  wear_detection: false
+
+microphone:
+  count: 2
+  enc_type: AI deep-call ENC
+
+compatibility:
+  samsung:
+    codec: AAC
+    hi_res: false
+  iphone:
+    codec: AAC
+    hi_res: false
+
+prices:
+  - platform: flipkart
+    price: 1999
+  - platform: amazon
+    price: 1999
+
+special_features:
+  - 360 Spatial Audio
+  - 45ms ultra-low latency
+
+tags:
+  - ultra-budget
+  - 45ms low latency
+  - gaming

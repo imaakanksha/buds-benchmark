@@ -1,0 +1,66 @@
+id: oneplus-nord-buds-3-pro
+name: OnePlus Nord Buds 3 Pro
+brand: OnePlus
+launched: "2024-07"
+mrp: 3299
+
+audio:
+  driver_type: single
+  driver_sizes_mm: [12.4]
+  driver_material: titanized diaphragm
+  codecs: ["AAC", "SBC"]
+  hi_res_certified: false
+  spatial_audio: false
+
+anc:
+  type: hybrid
+  depth_db: 49
+  adaptive: false
+  transparency_mode: true
+
+battery:
+  total_hours: 44
+  earbud_hours: 12
+  fast_charge:
+    minutes: 10
+    hours_gained: 11
+  wireless_charging: false
+
+connectivity:
+  bluetooth_version: "5.4"
+  multipoint: false
+  max_devices: 1
+
+build:
+  ip_rating: IP55
+  weight_per_bud_g: 4.4
+  wear_detection: false
+
+microphone:
+  count: 3
+  enc_type: Clear Call algorithm
+
+compatibility:
+  samsung:
+    codec: AAC
+    hi_res: false
+  iphone:
+    codec: AAC
+    hi_res: false
+  oneplus:
+    codec: AAC
+    hi_res: false
+
+prices:
+  - platform: amazon
+    price: 3099
+  - platform: flipkart
+    price: 2799
+
+special_features:
+  - BassWave 2.0
+  - 49dB Hybrid ANC
+
+tags:
+  - value-classic
+  - bass-heavy

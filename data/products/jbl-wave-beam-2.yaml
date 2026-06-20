@@ -1,0 +1,66 @@
+id: jbl-wave-beam-2
+name: JBL Wave Beam 2
+brand: JBL
+launched: "2024-12"
+mrp: 3999
+
+audio:
+  driver_type: single
+  driver_sizes_mm: [8]
+  driver_material: dynamic
+  codecs: ["AAC", "SBC"]
+  hi_res_certified: false
+  spatial_audio: false
+
+anc:
+  type: feedforward
+  depth_db: 30
+  adaptive: false
+  transparency_mode: true
+
+battery:
+  total_hours: 40
+  earbud_hours: 10
+  fast_charge:
+    minutes: 10
+    hours_gained: 3
+  wireless_charging: false
+
+connectivity:
+  bluetooth_version: "5.3"
+  multipoint: true
+  max_devices: 2
+
+build:
+  ip_rating: IP54
+  weight_per_bud_g: 4.3
+  wear_detection: false
+
+microphone:
+  count: 4
+  enc_type: VoiceAware
+
+compatibility:
+  samsung:
+    codec: AAC
+    hi_res: false
+  iphone:
+    codec: AAC
+    hi_res: false
+
+prices:
+  - platform: amazon
+    price: 2999
+  - platform: croma
+    price: 2999
+
+special_features:
+  - JBL Pure Bass Sound
+  - Smart Ambient
+  - Google Fast Pair
+  - Microsoft Swift Pair
+
+tags:
+  - jbl
+  - pure-bass
+  - brand-trust

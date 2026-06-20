@@ -1,0 +1,63 @@
+id: boat-nirvana-ion-anc
+name: boAt Nirvana Ion ANC
+brand: boAt
+launched: "2024-06"
+mrp: 2990
+
+audio:
+  driver_type: single
+  driver_sizes_mm: [10]
+  driver_material: dynamic
+  codecs: ["AAC", "SBC"]
+  hi_res_certified: false
+  spatial_audio: false
+
+anc:
+  type: hybrid
+  depth_db: 32
+  adaptive: false
+  transparency_mode: true
+
+battery:
+  total_hours: 120
+  earbud_hours: 18
+  fast_charge: null
+  wireless_charging: false
+
+connectivity:
+  bluetooth_version: "5.3"
+  multipoint: false
+  max_devices: 1
+
+build:
+  ip_rating: IPX4
+  weight_per_bud_g: 4.5
+  wear_detection: false
+
+microphone:
+  count: 2
+  enc_type: ENx
+
+compatibility:
+  samsung:
+    codec: AAC
+    hi_res: false
+  iphone:
+    codec: AAC
+    hi_res: false
+
+prices:
+  - platform: amazon
+    price: 1899
+  - platform: flipkart
+    price: 1999
+
+special_features:
+  - 120 hours total battery
+  - BEAST Mode 60ms latency
+  - Dual EQ modes
+
+tags:
+  - battery-monster
+  - 60ms low latency
+  - beast mode

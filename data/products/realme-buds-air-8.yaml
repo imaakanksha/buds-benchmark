@@ -1,0 +1,76 @@
+id: realme-buds-air-8
+name: Realme Buds Air 8
+brand: Realme
+launched: "2026-01"
+mrp: 5299
+
+audio:
+  driver_type: dual
+  driver_sizes_mm: [11, 6]
+  driver_material: "dynamic + micro-planar tweeter"
+  codecs: ["LHDC 5.0", "AAC", "SBC"]
+  hi_res_certified: true
+  spatial_audio: true
+
+anc:
+  type: hybrid
+  depth_db: 55
+  adaptive: true
+  transparency_mode: true
+
+battery:
+  total_hours: 58
+  earbud_hours: 13
+  fast_charge:
+    minutes: 10
+    hours_gained: 11
+  wireless_charging: false
+
+connectivity:
+  bluetooth_version: "5.4"
+  multipoint: true
+  max_devices: 2
+
+build:
+  ip_rating: IP55
+  weight_per_bud_g: 4.6
+  wear_detection: false
+
+microphone:
+  count: 6
+  enc_type: AI-DNN
+
+compatibility:
+  samsung:
+    codec: AAC
+    hi_res: false
+  iphone:
+    codec: AAC
+    hi_res: false
+  oneplus:
+    codec: LHDC 5.0
+    hi_res: true
+  pixel:
+    codec: AAC
+    hi_res: false
+
+prices:
+  - platform: flipkart
+    price: 3599
+  - platform: amazon
+    price: 3799
+
+special_features:
+  - 55dB ANC (strongest in segment)
+  - Master Design by Naoto Fukasawa
+  - AI live translation
+  - 3D spatial audio
+  - 45ms low latency
+
+tags:
+  - dual-driver
+  - lhdc
+  - designer-collab
+  - strongest-anc
+  - 45ms low latency
+  - gaming

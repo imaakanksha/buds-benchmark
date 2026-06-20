@@ -5,7 +5,7 @@ from __future__ import annotations
 from enum import Enum
 from typing import Optional
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, ConfigDict, Field
 
 
 class DriverType(str, Enum):
@@ -156,8 +156,7 @@ class ScoredProduct(BaseModel):
     breakdown: dict[str, float] = Field(default_factory=dict)
     rank: int = Field(default=0)
 
-    class Config:
-        arbitrary_types_allowed = True
+    model_config = ConfigDict(arbitrary_types_allowed=True)
 
 
 class UserProfile(BaseModel):

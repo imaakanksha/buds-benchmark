@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/python-3.11+-blue?style=flat-square&logo=python" alt="Python 3.11+">
   <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="MIT License">
-  <img src="https://img.shields.io/badge/products-9+-orange?style=flat-square" alt="9+ Products">
+  <img src="https://img.shields.io/badge/products-10-orange?style=flat-square" alt="10 Products">
   <img src="https://img.shields.io/badge/last%20updated-June%202026-brightgreen?style=flat-square" alt="Last Updated">
 </p>
 
@@ -75,17 +75,20 @@ python cli.py list
 python cli.py report --budget 4000 --phone samsung --output reports/samsung-under-4k.md
 ```
 
+📖 **New to buds-benchmark?** See the [Getting Started Guide](GETTING_STARTED.md) for detailed usage, profile customization, and India-specific buying tips.
+
 ## 📁 Project Structure
 
 ```
 buds-benchmark/
-├── data/products/          # 📦 One YAML file per earbud (9 products)
+├── data/products/          # 📦 One YAML file per earbud (10 products)
 ├── profiles/               # 👤 User priority presets (5 profiles)
 ├── src/                    # 🐍 Scoring engine, recommender, report generator
 ├── tests/                  # ✅ pytest test suite
 ├── reports/                # 📄 Pre-generated comparison reports
-├── research/               # 🔬 Deep-dive analysis articles
+├── research/               # 🔬 4 deep-dive analysis articles
 ├── cli.py                  # 🖥️ Command-line interface
+├── GETTING_STARTED.md      # 📖 Detailed usage guide with buying tips
 ├── METHODOLOGY.md          # 📐 Scoring methodology (fully transparent)
 └── CONTRIBUTING.md         # 🤝 How to add new earbuds
 ```
@@ -145,17 +148,31 @@ We also welcome:
 
 ## 📊 Pre-Generated Reports
 
-Browse these reports directly on GitHub:
+Browse these reports directly on GitHub — [full index](reports/README.md):
 
-- [Best Earbuds Under ₹4,000 for Samsung](reports/)
-- More coming soon...
+- [Best Earbuds Under ₹4,000 for Samsung](reports/under-4000/samsung-optimized.md) — Samsung-optimized profile
+- [Best Earbuds Under ₹4,000 (Balanced)](reports/under-4000/balanced.md) — equal weight on all parameters
+- [Best Earbuds Under ₹2,000](reports/under-2000/budget-picks.md) — max value per rupee
 
 ## 🔬 Research Library
 
-Deep-dive articles that explain the *why* behind the data:
+Deep-dive articles that explain the *why* behind the data — [full index](research/README.md):
 
 - [Codec Compatibility: Why LHDC Doesn't Work on Samsung](research/codec-compatibility-matrix.md)
-- More coming soon...
+- [Headphones vs Earbuds: 14-Dimension Analysis](research/headphones-vs-earbuds.md)
+- [Under ₹4,000: First-Principles Scoring with Bias Audit](research/under-4000-india-june-2026.md)
+- [CMF Buds 2A vs Pro 2: Head-to-Head](research/cmf-buds-2a-vs-pro-2.md)
+
+## 💡 Key Findings
+
+Insights discovered during research that most comparison sites miss:
+
+1. **LHDC doesn't work on Samsung.** Earbuds advertising "Hi-Res LHDC 5.0" fall back to AAC on Samsung phones. Only LDAC works.
+2. **ANC ≠ ENC.** Budget brands advertise "ENC" to imply noise cancellation, but ENC only cleans your voice for callers — it doesn't block noise for YOU.
+3. **Dual drivers are a real physics advantage.** Two specialized drivers (bass + tweeter) produce measurably better frequency separation than one general-purpose driver.
+4. **BT 6.1 vs 5.4 has zero audible difference.** It's a future-proofing spec, not a sound quality improvement.
+5. **Quick commerce doesn't carry specific models.** Blinkit, Zepto, and Instamart stock generic brands, not specific models like CMF Buds Pro 2.
+6. **MRP is fiction.** Always check actual selling price — MRP is inflated by 30-50% on most earbuds.
 
 ## 🛠️ Tech Stack
 
